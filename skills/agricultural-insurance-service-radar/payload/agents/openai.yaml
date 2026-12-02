@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农业保险服务招投标商机雷达"
+display_name_en: "Agricultural Insurance Service Radar"
+short_description: "查政策性农业保险、承保经办、查勘定损与理赔服务商机"
+description: "面向保险机构与涉农服务机构发现农业保险服务采购线索；覆盖政策性农业保险与种植业、养殖业、林业及价格指数、天气指数保险的承保经办机构遴选、查勘定损与理赔服务、宣传培训与绩效评价、再保险及配套技术服务；默认查全国近30个自然日第1页，排除车险财产险责任险等非农险种、耕种防收等农业社会化作业、农产品与农资农机实物采购、农业保险信息平台开发建设，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-insurance-service-radar 查询农业保险服务商机，并保留险种与参保对象、承保区域与期限、业务形态、服务清单边界、保费与补贴口径、经办资格条件的核验状态。"
+examples_zh:
+  - "查全国近30天政策性农业保险经办机构遴选和查勘定损服务项目，先看第1页。"
+  - "查河南、山东、四川的种植业养殖业保险承保和理赔服务采购线索。"
+  - "分析近6个月农业保险服务采购，说明险种、服务内容、费用口径和采购人。"
+examples_en:
+  - "Find nationwide policy-backed agricultural insurance underwriting and loss assessment service projects from the past 30 days, starting with page one."
+  - "Find crop and livestock insurance underwriting and claims service procurement in Henan, Shandong and Sichuan."
+  - "Analyze six months of agricultural insurance service procurement, stating insurance types, service scope, fee basis and purchasers."
+interface:
+  display_name: "农业保险服务招投标商机雷达"
+  short_description: "查政策性农业保险、承保经办、查勘定损与理赔服务商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-insurance-service-radar 查询农业保险服务商机。"
